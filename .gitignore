@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+.env
+.vscode/
+kafka_data/
+es_data/
+checkpoint/
